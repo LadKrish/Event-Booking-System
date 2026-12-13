@@ -33,13 +33,3 @@ See `.env.example` for `DJANGO_SECRET_KEY`, `DJANGO_DEBUG`, `DATABASE_URL` (opti
 ## Test Report
 - **Backend (`pytest --cov=users --cov=events --cov=bookings`)**: 15 passed, **94% total coverage** (`bookings/services.py` 92%, `users/services.py` 94%, `events/services.py` 83%).
 - **Frontend (`npx vitest run`)**: 4 test files, 6 passed (`currency.test.ts`, `BookingSheet.test.tsx`, `EventCard.test.tsx`, `BookingsPage.test.tsx`).
-
-## Where to Add Your Own Logic
-- **Tunable constants**: `backend/config/constants.py` (`MAX_TICKETS_PER_BOOKING`, `USD_PER_INR`) and `frontend/src/config.ts` (`API_BASE_URL`, `USD_PER_INR`, `DEFAULT_CURRENCY`, `CATEGORIES`).
-- **Registration / invite rules**: `backend/users/services.py` (`# CUSTOM LOGIC HERE`).
-- **Event creation rules**: `backend/events/services.py` (`# CUSTOM LOGIC HERE`).
-- **Discounts, promo codes, per-user ticket caps**: `backend/bookings/services.py` (`# CUSTOM LOGIC HERE`).
-- **Theme colors**: `frontend/src/index.css` CSS variables and `frontend/tailwind.config.js`.
-
-## My AI Usage
-*(Reflection to be added by author.)*
