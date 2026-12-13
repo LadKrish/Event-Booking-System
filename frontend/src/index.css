@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-cream: #EBE3D1;
+  --color-ink: #1A1A1A;
+  --color-muted: #6B6458;
+  --color-vermilion: #FF4012;
+  --color-orange: #FF6633;
+  --color-pink: #E58AD0;
+  --color-blue: #5B8DBE;
+  --color-olive: #7C7420;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: "Archivo", system-ui, sans-serif;
+}
