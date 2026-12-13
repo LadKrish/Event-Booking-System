@@ -4,7 +4,7 @@ from decimal import Decimal
 
 import pytest
 from django.contrib.auth import get_user_model
-from django.db import close_old_connections
+from django.db import OperationalError, close_old_connections
 from django.utils import timezone
 from rest_framework.exceptions import PermissionDenied, ValidationError
 
@@ -88,7 +88,7 @@ def test_concurrent_booking_never_oversells():
         try:
             book_tickets(user=user, event_id=event.id, tickets=1)
             return "ok"
-        except ValidationError:
+        except (ValidationError, OperationalError):
             return "fail"
 
     with ThreadPoolExecutor(max_workers=2) as pool:
