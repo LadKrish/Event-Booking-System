@@ -4,6 +4,7 @@ import { Header, Tab } from "./components/Header";
 import { Toast } from "./components/Toast";
 import { AuthProvider } from "./hooks/useAuth";
 import { CurrencyProvider } from "./hooks/useCurrency";
+import { ThemeProvider } from "./hooks/useTheme";
 import { AdminPage } from "./pages/AdminPage";
 import { AuthPage } from "./pages/AuthPage";
 import { BookingsPage } from "./pages/BookingsPage";
@@ -48,10 +49,12 @@ function AppShell() {
 
 export default function App() {
   return (
-    <AuthProvider>
-      <CurrencyProvider>
-        <AppShell />
-      </CurrencyProvider>
-    </AuthProvider>
+    <ThemeProvider>
+      <AuthProvider>
+        <CurrencyProvider>
+          <AppShell />
+        </CurrencyProvider>
+      </AuthProvider>
+    </ThemeProvider>
   );
 }

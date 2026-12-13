@@ -13,6 +13,17 @@
   --color-olive: #A69F4E;
 }
 
+[data-theme="dark"] {
+  --color-cream: #181715;
+  --color-ink: #F5F0E4;
+  --color-muted: #A69F91;
+  --color-vermilion: #FF5733;
+  --color-orange: #CC6B49;
+  --color-pink: #B86EA6;
+  --color-blue: #4E78A0;
+  --color-olive: #7D7736;
+}
+
 body {
   background-color: var(--color-cream);
   color: var(--color-ink);

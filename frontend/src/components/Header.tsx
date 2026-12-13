@@ -1,5 +1,6 @@
 import { useAuth } from "../hooks/useAuth";
 import { useCurrency } from "../hooks/useCurrency";
+import { useTheme } from "../hooks/useTheme";
 
 export type Tab = "events" | "bookings" | "admin" | "auth";
 
@@ -11,6 +12,7 @@ interface Props {
 export function Header({ activeTab, onNavigate }: Props) {
   const { user, logout } = useAuth();
   const { currency, toggleCurrency } = useCurrency();
+  const { theme, toggleTheme } = useTheme();
 
   return (
     <header className="sticky top-0 z-30 border-b border-ink/15 bg-cream/95 backdrop-blur-sm">
@@ -55,9 +57,17 @@ export function Header({ activeTab, onNavigate }: Props) {
         <div className="flex items-center gap-2">
           <button
             type="button"
+            onClick={toggleTheme}
+            aria-label="Toggle theme"
+            className="rounded-lg border border-ink/30 px-2.5 py-1 font-mono text-xs font-medium text-ink"
+          >
+            {theme === "light" ? "Dark" : "Light"}
+          </button>
+          <button
+            type="button"
             onClick={toggleCurrency}
             aria-label="Toggle currency"
-            className="rounded-lg border border-ink/20 px-2.5 py-1 font-mono text-xs font-medium text-ink"
+            className="rounded-lg border border-ink/30 px-2.5 py-1 font-mono text-xs font-medium text-ink"
           >
             {currency === "INR" ? "₹ INR" : "$ USD"}
           </button>
