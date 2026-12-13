@@ -10,7 +10,7 @@ const CATEGORY_BG: Record<Category, string> = {
 export function PosterArt({ category }: { category: Category }) {
   return (
     <div
-      className={`${CATEGORY_BG[category]} relative flex h-44 w-full items-center justify-center overflow-hidden rounded-xl border border-ink/15`}
+      className={`${CATEGORY_BG[category]} relative flex h-44 w-full items-center justify-center overflow-hidden rounded-xl border border-ink/40`}
       aria-hidden="true"
     >
       {category === "concert" && (

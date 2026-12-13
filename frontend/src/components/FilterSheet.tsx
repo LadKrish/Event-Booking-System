@@ -17,8 +17,8 @@ export function FilterSheet({ initial, onApply, onClose }: Props) {
   const [values, setValues] = useState<FilterValues>(initial);
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/40 sm:items-center">
-      <div className="w-full max-w-md rounded-t-2xl border border-ink/20 bg-cream p-5 sm:rounded-2xl">
+    <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/60 sm:items-center">
+      <div className="w-full max-w-md rounded-t-2xl border-2 border-ink bg-cream p-5 sm:rounded-2xl">
         <div className="flex items-center justify-between">
           <h2 className="text-lg font-bold text-ink">Filters</h2>
           <button

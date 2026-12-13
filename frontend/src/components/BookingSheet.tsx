@@ -28,12 +28,12 @@ export function BookingSheet({ event, onClose, onConfirm }: Props) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center bg-ink/40 sm:items-center"
+      className="fixed inset-0 z-50 flex items-end justify-center bg-ink/60 sm:items-center"
       role="dialog"
       aria-modal="true"
       aria-label={`Book ${event.name}`}
     >
-      <div className="w-full max-w-md rounded-t-2xl border border-ink/20 bg-cream p-5 sm:rounded-2xl">
+      <div className="w-full max-w-md rounded-t-2xl border-2 border-ink bg-cream p-5 sm:rounded-2xl">
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="font-mono text-[11px] uppercase tracking-wider text-muted">
@@ -53,7 +53,7 @@ export function BookingSheet({ event, onClose, onConfirm }: Props) {
           </button>
         </div>
 
-        <div className="mt-5 flex items-center justify-between rounded-xl border border-ink/15 p-3">
+        <div className="mt-5 flex items-center justify-between rounded-xl border border-ink/40 p-3">
           <span className="font-mono text-xs uppercase text-muted">Tickets</span>
           <div className="flex items-center gap-3">
             <button

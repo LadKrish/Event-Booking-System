@@ -24,12 +24,12 @@ export function EventCard({ event, onBook }: Props) {
       : `${event.seats_available} left`;
 
   return (
-    <article className="flex flex-col justify-between rounded-2xl border border-ink/15 bg-cream p-3">
+    <article className="flex flex-col justify-between rounded-2xl border border-ink/45 bg-cream p-3">
       <div>
         <PosterArt category={event.category} />
         <div className="mt-3 flex items-center justify-between gap-2">
           <span
-            className={`inline-block rounded-full border border-ink/15 px-2.5 py-0.5 font-mono text-[11px] uppercase tracking-wider text-ink ${cat?.color ?? "bg-cream"}`}
+            className={`inline-block rounded-full border border-ink/40 px-2.5 py-0.5 font-mono text-[11px] uppercase tracking-wider text-ink ${cat?.color ?? "bg-cream"}`}
           >
             {event.category}
           </span>
@@ -46,7 +46,7 @@ export function EventCard({ event, onBook }: Props) {
         </p>
       </div>
 
-      <div className="mt-4 flex items-center justify-between border-t border-ink/10 pt-3">
+      <div className="mt-4 flex items-center justify-between border-t border-ink/25 pt-3">
         <span className="font-mono text-sm font-medium text-ink">
           {formatPrice(event.price, currency)}
         </span>
