@@ -1,0 +1,102 @@
+[
+  {
+    "code": "KROWD-CON-01",
+    "name": "Prateek Kuhad: Silhouettes Tour",
+    "venue": "Sabarmati Riverfront Amphitheatre",
+    "city": "Ahmedabad",
+    "category": "concert",
+    "days_from_now": 4,
+    "price": "1499.00",
+    "seats_available": 42
+  },
+  {
+    "code": "KROWD-CON-02",
+    "name": "Nucleya Bass Arena",
+    "venue": "Jio World Garden",
+    "city": "Mumbai",
+    "category": "concert",
+    "days_from_now": 7,
+    "price": "1999.00",
+    "seats_available": 0
+  },
+  {
+    "code": "KROWD-CON-03",
+    "name": "Raga & Synth Fusion Night",
+    "venue": "Shaniwar Wada Courtyard",
+    "city": "Pune",
+    "category": "concert",
+    "days_from_now": 10,
+    "price": "799.00",
+    "seats_available": 65
+  },
+  {
+    "code": "KROWD-THE-01",
+    "name": "Zakir Khan Live: Papa Yaar",
+    "venue": "Siri Fort Auditorium",
+    "city": "Delhi",
+    "category": "theatre",
+    "days_from_now": 3,
+    "price": "999.00",
+    "seats_available": 12
+  },
+  {
+    "code": "KROWD-THE-02",
+    "name": "The Midnight Improv Collective",
+    "venue": "Ranga Shankara",
+    "city": "Bengaluru",
+    "category": "theatre",
+    "days_from_now": 6,
+    "price": "499.00",
+    "seats_available": 28
+  },
+  {
+    "code": "KROWD-THE-03",
+    "name": "Aadyam Stage: Waiting for Godot",
+    "venue": "Prithvi Theatre",
+    "city": "Mumbai",
+    "category": "theatre",
+    "hours_from_now": 0.25,
+    "price": "599.00",
+    "seats_available": 8
+  },
+  {
+    "code": "KROWD-SPT-01",
+    "name": "IPL Fan Park Screening: GT vs MI",
+    "venue": "GMDC Ground",
+    "city": "Ahmedabad",
+    "category": "sports",
+    "days_from_now": 2,
+    "price": "299.00",
+    "seats_available": 120
+  },
+  {
+    "code": "KROWD-SPT-02",
+    "name": "Bengaluru Midnight 10K Run",
+    "venue": "Cubbon Park",
+    "city": "Bengaluru",
+    "category": "sports",
+    "days_from_now": 14,
+    "price": "1299.00",
+    "seats_available": 85
+  },
+  {
+    "code": "KROWD-CNF-01",
+    "name": "IndiaJS & AI Builders Meetup",
+    "venue": "91Springboard Koramangala",
+    "city": "Bengaluru",
+    "category": "conference",
+    "days_from_now": 5,
+    "price": "499.00",
+    "seats_available": 35
+  },
+  {
+    "code": "KROWD-CNF-02",
+    "name": "Founders & Builders Summit 2026",
+    "venue": "Bharat Mandapam",
+    "city": "Delhi",
+    "category": "conference",
+    "days_from_now": 12,
+    "price": "4999.00",
+    "seats_available": 18
+  }
+]
